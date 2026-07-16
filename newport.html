@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>ABDUL QUDDUS BAIG | Portfolio</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#f6f9fc,#dbeafe);
+    color:#333;
+}
+
+/* HERO SECTION */
+
+.hero{
+    text-align:center;
+    padding:60px 20px;
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+    color:white;
+}
+
+.hero img{
+    height:220px;
+    width:220px;
+    border-radius:50%;
+    border:6px solid white;
+    box-shadow:0 0 25px rgba(0,0,0,0.4);
+    transition:0.5s;
+}
+
+.hero img:hover{
+    transform:scale(1.08);
+}
+
+.hero h1{
+    margin-top:20px;
+    font-size:50px;
+    text-shadow:3px 3px 8px black;
+}
+
+.hero h2{
+    margin-top:10px;
+    color:#facc15;
+}
+
+.hero p{
+    margin-top:15px;
+    font-size:18px;
+}
+
+.btn{
+    display:inline-block;
+    margin:15px;
+    padding:14px 30px;
+    background:white;
+    color:#1e40af;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+    box-shadow:5px 5px 15px rgba(0,0,0,0.3);
+    transition:0.4s;
+}
+
+.btn:hover{
+    background:#facc15;
+    transform:translateY(-5px);
+}
+
+/* CARD DESIGN */
+
+.section{
+    width:85%;
+    margin:40px auto;
+}
+
+.card{
+    background:white;
+    padding:30px;
+    border-radius:20px;
+    box-shadow:0px 8px 20px rgba(0,0,0,0.15);
+    margin-bottom:30px;
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+h2{
+    color:#1e40af;
+    margin-bottom:20px;
+    text-shadow:1px 1px 3px lightgray;
+}
+
+ul,ol{
+    margin-left:25px;
+}
+
+li{
+    margin:8px 0;
+}
+
+/* NAV BUTTONS */
+
+.menu{
+    text-align:center;
+}
+
+.menu a{
+    text-decoration:none;
+}
+
+.menu button{
+    margin:10px;
+    padding:15px 25px;
+    font-size:20px;
+    border:none;
+    border-radius:15px;
+    background:#2563eb;
+    color:white;
+    cursor:pointer;
+    box-shadow:5px 5px 15px gray;
+    transition:0.4s;
+}
+
+.menu button:hover{
+    background:#f59e0b;
+    transform:scale(1.05);
+}
+
+/* CONTACT FORM */
+
+form{
+    max-width:600px;
+}
+
+input[type=text],
+input[type=email],
+textarea{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border-radius:10px;
+    border:2px solid #2563eb;
+}
+
+input[type=submit],
+input[type=reset]{
+    padding:12px 25px;
+    border:none;
+    border-radius:10px;
+    margin-top:15px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+input[type=submit]{
+    background:#16a34a;
+    color:white;
+}
+
+input[type=reset]{
+    background:#dc2626;
+    color:white;
+}
+
+input[type=submit]:hover,
+input[type=reset]:hover{
+    opacity:0.9;
+}
+
+/* LINKS */
+
+.social a{
+    display:inline-block;
+    margin:10px;
+    text-decoration:none;
+    color:#2563eb;
+    font-size:18px;
+    font-weight:bold;
+}
+
+.social a:hover{
+    color:#f59e0b;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    background:#1e293b;
+    color:white;
+    padding:30px;
+    margin-top:40px;
+}
+
+footer a{
+    color:#facc15;
+    text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- HERO -->
+
+<section class="hero">
+<h1>Hi, I'm ABDUL QUDDUS BAIG 👋</h1>
+
+<img src="linked in photo.png" alt="Profile Photo">
+
+<h2>DATA SCIENTIST & DATA ANALYST</h2>
+
+<p>
+I build programs and Database management.<br>
+Passionate about Coding, AI/ML,Database operating and Problem Solving.
+</p>
+
+<a href="#about" class="btn">View Profile</a>
+<a href="#contact" class="btn">Contact Me</a>
+
+</section>
+
+<!-- ABOUT -->
+
+<div class="section">
+
+<div class="card" id="about">
+
+<h2>About Me</h2>
+
+<p>
+I am a student and aspiring Data scientist who enjoys devloping programs and learning emerging technologies.
+</p>
+
+<br>
+
+<h3>What I Do</h3>
+
+<ul>
+<li>SQL Developer</li>
+<li>Website Design</li>
+<li>AI / ML</li>
+<li>Problem Solving</li>
+<li>Frontend Development</li>
+<li>Programming</li>
+</ul>
+
+<br>
+
+<h3>TOOLS</h3>
+
+<ul>
+<li>Advanced Python</li>
+<li>AI / ML</li>
+<li>MongoDB</li>
+<li>SQL</li>
+<li>Jupyter Notebook</li>
+<li>Advanced Excel</li>
+</ul>
+
+</div>
+
+<!-- MENU -->
+
+<div class="card menu">
+
+<a href="myPROJECTS.html">
+<button>📂 Projects</button>
+</a>
+
+<a href="skills and goals.html">
+<button>💻 Skills & Goals</button>
+</a>
+
+<a href="certifications.html">
+<button>🏆 Certificates</button>
+</a>
+
+<a href="QUALIFICATION.html">
+<button>🎓 Qualification</button>
+</a>
+
+</div>
+
+<!-- EXPERIENCE -->
+
+<div class="card">
+
+<h2>Experience & Achievements</h2>
+
+<ol>
+<li>Completed Data Science Course (2026)</li>
+<li>Completed Advanced Excel with AI</li>
+<li>Built 10+ Personal Projects</li>
+<li>Contributed to Open Source Projects</li>
+<li>Microsoft Data Analyst Certificate</li>
+<li>Data Science Methodologies Certificate</li>
+</ol>
+
+</div>
+
+<!-- SKILLS -->
+
+<div class="card">
+
+<h2>Skills</h2>
+
+<ul>
+<li>Data Science</li>
+<li>Python Programming</li>
+<li>MySQL</li>
+<li>HTML & CSS</li>
+<li>Excel</li>
+</ul>
+
+</div>
+
+<!-- TESTIMONIALS -->
+
+<div class="card">
+
+<h2>Testimonials</h2>
+
+<b>Teacher Feedback</b>
+
+<p>
+Abdul Quddus Baig is a hardworking student with excellent
+problem-solving skills.
+</p>
+
+<br>
+
+<b>Friend Feedback</b>
+
+<p>
+He is great at building websites and helping others learn coding.
+</p>
+
+</div>
+
+<!-- CONTACT -->
+
+<div class="card" id="contact">
+
+<h2>Contact Me</h2>
+
+<form>
+
+<input type="text" placeholder="Enter Name" required>
+
+<br><br>
+
+<input type="email" placeholder="Enter Email">
+
+<br><br>
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<br>
+
+<input type="submit" value="Send Message">
+
+<input type="reset" value="Clear">
+
+</form>
+
+</div>
+
+<!-- SOCIAL -->
+
+<div class="card social">
+
+<h2>Connect With Me</h2>
+
+<a href="https://github.com/abdulquddus-abd">GitHub</a>
+
+<a href="https://www.linkedin.com/in/abdul-quddus-baig-abb7573a8">
+LinkedIn
+</a>
+
+<a href="mailto:abdulquddusbaig5@gmail.com">
+Email
+</a>
+
+</div>
+
+</div>
+
+<!-- FOOTER -->
+
+<footer>
+
+<h3>Quick Navigation</h3>
+
+<a href="#">Home</a> |
+<a href="#about">About</a> |
+<a href="#contact">Contact</a>
+
+<br><br>
+
+© 2026 ABDUL QUDDUS BAIG Portfolio
+
+</footer>
+
+</body>
+</html>
